@@ -2346,7 +2346,7 @@ parody:doupo cangqiong -> 原作:斗破苍穹
 parody:nige jouzu no wakagimi -> 原作:擅长逃跑的殿下
 parody:the flash -> 原作:闪电侠
 parody:wonderful precure -> 原作:美妙宠物 光之美少女
-parody:katsute mahou shoujo to aku wa tekitai shite ita. -> 原作:魔法少女与邪恶曾经敌对。
+parody:katsute mahou shoujo to aku wa tekitai shite ita. -> 原作:魔法少女与邪恶曾经敌对
 parody:maplestory -> 原作:冒险岛
 parody:tengoku daimakyou -> 原作:天国大魔境
 parody:black myth wukong -> 原作:黑神话：悟空
@@ -2404,7 +2404,7 @@ parody:ore dake haireru kakushi dungeon -> 原作:只有我能进入的隐藏迷
 parody:yumemiru danshi wa genjitsushugisha -> 原作:满怀美梦的少年是现实主义者
 parody:solo leveling -> 原作:我独自升级
 parody:lv2 kara cheat datta motoyuusha kouho no mattari isekai life -> 原作:从Lv2开始开外挂的前勇者候补过着悠哉异世界生活
-parody:one room hiatari futsuu tenshi-tsuki -> 原作:单人房、日照一般、附天使。
+parody:one room hiatari futsuu tenshi-tsuki -> 原作:单人房、日照一般、附天使
 parody:shukufuku no campanella -> 原作:祝福的钟声
 parody:wonderland wars -> 原作:Wonderland Wars
 parody:isekai meikyuu de harem o -> 原作:异世界迷宫里的后宫生活
@@ -2816,7 +2816,7 @@ parody:omae gotoki ga maou ni kateru to omouna -> 原作:被勇者小队逐出�
 parody:ore wa seikan kokka no akutoku ryoushu -> 原作:我是星际国家的恶德领主
 parody:active raid -> 原作:机动强袭室第八系
 parody:tojima tanzaburo wa kamen rider ni naritai -> 原作:东岛丹三郎想成为假面骑士
-parody:magical explorer -> 原作:魔法★探险家 转生为成人游戏万年男二又怎样，我要活用游戏知识自由生活
+parody:magical explorer -> 原作:魔法★探险家
 parody:chaos zero nightmare -> 原作:卡厄思梦境
 parody:renegade immortal -> 原作:仙逆
 parody:fuyukara kururu. -> 原作:冬旅，方冥冥
@@ -3102,6 +3102,14 @@ parody:act-age -> 原作:演员夜凪景 Act-Age
 parody:sasaki to p-chan -> 原作:佐佐木与文鸟小哔
 parody:isekai samurai -> 原作:异世界武士
 parody:leadale no daichi nite -> 原作:里亚德录大地
+parody:ookami kakushi -> 原作:ookami kakushi
+parody:jungle de ikou -> 原作:丛林跟我走！
+parody:balto -> 原作:小狗波图
+parody:mezametara saikyou soubi to uchuusenmochi -> 原作:一觉醒来坐拥神装和飞船
+parody:sentai daishikkaku -> 原作:战队大失格
+parody:ulysses jeanne darc to renkin no kishi -> 原作:尤利西斯 贞德与炼金骑士
+parody:vtuber nandaga haishin kiriwasuretara densetsu ni natteta -> 原作:身为VTuber的我因为忘记关台而成了传说
+parody:party kara tsuiho sareta sono chiyushi jitsu wa saikyo ni tsuki -> 原作:被队伍驱逐的治愈师，其实是最强的
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -8220,7 +8228,7 @@ character:songque -> 角色:松雀
 character:mei ling -> 角色:mei ling
 character:vepley -> 角色:维普蕾
 character:general liu -> 角色:刘氏步枪 | 刘莳
-character:angelica -> 角色:安洁莉娅 | 安琪莉珂
+character:angelica -> 角色:安洁莉卡 | 安琪莉珂
 character:helianthus -> 角色:赫丽安图丝
 character:anna viktorovna tsoi -> 角色:安娜·维克多洛夫纳·崔
 character:ballista -> 角色:芭莉斯塔
@@ -13175,6 +13183,30 @@ character:arclight -> 角色:弧光
 character:shion nasturtium -> 角色:紫苑·金莲花
 character:caroline inglaud -> 角色:卡罗琳·伊葛洛特
 character:rain hagwell -> 角色:莱恩·哈格韦尔
+character:prisoner veronica -> 角色:囚犯维罗妮卡
+character:xiaolan -> 角色:小兰
+character:airi sena -> 角色:濑名爱理
+character:sakuno uryuu -> 角色:瓜生樱乃
+character:miu amaha -> 角色:天羽美雨
+character:bemstar -> 角色:贝蒙斯坦
+character:suzu fujibayashi -> 角色:藤林玲
+character:fuuka kiryuuin -> 角色:鬼龙院枫花
+character:mimi -> 角色:米米
+character:ludivine marie-ange de la trefle -> 角色:琉迪薇努·玛莉·安洁·多·拉·多雷弗尔
+character:marino hanamura -> 角色:花邑毬乃
+character:yuuka sonobe -> 角色:园部优花
+character:towa -> 角色:飞羽
+character:miyabi hotaka -> 角色:穗高雅
+character:byakuya mimori -> 角色:深森白夜
+character:konomi fujimiya -> 角色:富士宫木实
+character:futaba kuroe -> 角色:黑江双叶
+character:reliared silver -> 角色:蕾莉亚萝德·席尔瓦
+character:hildetaura altoire -> 角色:希尔德朵菈·阿鲁特瓦尔
+character:calca bessarez -> 角色:卡尔嘉·贝萨雷斯
+character:alexandra tamsanqa -> 角色:亚历珊德拉
+character:yashiro -> 角色:社
+character:elza -> 角色:艾莎
+character:jinako carigiri -> 角色:吉娜可·加里吉利
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27533,6 +27565,16 @@ group:hotel shikinseki -> 团队:ホテル試金石
 group:tsukuneya -> 团队:つくね屋
 group:250ponoroji -> 团队:250歩の路地
 group:shoujo tetsugaku -> 团队:少女哲学
+group:double shampoo -> 团队:だぶるしゃんぷ～
+group:okuchi no okuchi -> 团队:お口の奥地
+group:mei no haha -> 团队:めいの母
+group:tomosaka -> 团队:ともさか
+group:y no kobako -> 团队:Yの小箱
+group:kurukuru ponzu -> 团队:くるくるポン酢
+group:syrup -> 团队:シロップ
+group:pantsu hakanai -> 团队:パンツ儚い
+group:shikoutsubo -> 团队:シコウツボ
+group:wolf wan -> 团队:うるふわん
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -30355,7 +30397,7 @@ artist:kudo -> 艺术家:９℃
 artist:sumii -> 艺术家:すみい
 artist:ai takurou -> 艺术家:安威拓郎
 artist:nagisora riku -> 艺术家:凪空りく
-artist:minase -> 艺术家:<p>御奈瀬 | 三七瀬</p>
+artist:minase -> 艺术家:御奈瀬 | 三七瀬
 artist:niwacho -> 艺术家:niwacho
 artist:yasaka syu -> 艺术家:矢坂しゅう
 artist:nimuno -> 艺术家:にむの
@@ -43355,6 +43397,23 @@ artist:hondy -> 艺术家:ほんでぃ
 artist:horochi -> 艺术家:歩路地
 artist:ariatorai -> 艺术家:ありあとらい
 artist:toushitu katamaru -> 艺术家:糖質過多丸
+artist:nido arai -> 艺术家:二度洗
+artist:watari kaoru -> 艺术家:渡薫
+artist:piyo at -> 艺术家:ピヨ＠
+artist:terada katsuya -> 艺术家:寺田克也
+artist:high cheese -> 艺术家:はいちーず
+artist:nye -> 艺术家:Nye
+artist:pizaman -> 艺术家:Pizaman
+artist:citron -> 艺术家:氏とろん
+artist:pro shimin -> 艺术家:プロ市民
+artist:donguri iifz kai -> 艺术家:どんぐりIIFZ改
+artist:topu -> 艺术家:トプ
+artist:kotamatimo -> 艺术家:こたまちも
+artist:akifn -> 艺术家:AkiFn
+artist:shikoutsubo -> 艺术家:シコウツボ
+artist:furry -> 艺术家:オルトロスは恋がしたい
+artist:un equals shokutarou -> 艺术家:うん＝食太郎
+artist:ninoji -> 艺术家:にのじ
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
@@ -43532,6 +43591,7 @@ cosplayer:mikojiangww -> Coser:Miko酱ww
 cosplayer:nangong -> Coser:南宫
 cosplayer:shika xiaolu lu -> Coser:Shika小鹿鹿
 cosplayer:qiuhe keji -> Coser:秋和柯基
+cosplayer:tiny asa -> Coser:Tiny Asa
 male:age progression -> 男性:年龄增长
 male:age regression -> 男性:返老还童
 male:dilf -> 男性:熟男
