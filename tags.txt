@@ -303,7 +303,7 @@ parody:dragon quest iv -> 原作:勇者斗恶龙IV 被引导的人们
 parody:dragon quest v -> 原作:勇者斗恶龙V 天空的新娘
 parody:dragon quest vi -> 原作:勇者斗恶龙VI 幻之大地
 parody:dragon quest vii -> 原作:勇者斗恶龙VII 伊甸的战士们
-parody:dragon quest viii -> 原作:勇者斗恶龙VIII 天空、碧海、大地与被诅咒的公主
+parody:dragon quest viii -> 原作:勇者斗恶龙VIII
 parody:dragon quest ix -> 原作:勇者斗恶龙IX 星空的守护者
 parody:dragon quest x -> 原作:勇者斗恶龙X 觉醒的五种族 Online
 parody:dragon quest xi -> 原作:勇者斗恶龙XI 追寻逝去的时光
@@ -1426,7 +1426,7 @@ parody:planetarian -> 原作:星之梦
 parody:cave story -> 原作:洞窟物语
 parody:btooom -> 原作:BTOOOM!惊爆游戏
 parody:nichijou -> 原作:日常
-parody:isekai maou to shoukan shoujo no dorei majutsu -> 原作:异界少女召唤术
+parody:isekai maou to shoukan shoujo no dorei majutsu -> 原作:异世界魔王与召唤少女的奴隶魔术
 parody:winnie the pooh -> 原作:小熊维尼
 parody:bravest warriors -> 原作:无惧勇士
 parody:candy candy -> 原作:小甜甜
@@ -2199,7 +2199,7 @@ parody:witchs weapon -> 原作:魔女兵器
 parody:dead by daylight -> 原作:黎明杀机
 parody:sakuna of rice and ruin -> 原作:天穗之咲稻姬
 parody:oshi no ko -> 原作:我推的孩子
-parody:tensei shitara ken deshita -> 原作:转生就是剑
+parody:tensei shitara ken deshita -> 原作:转生成为魔剑了
 parody:juuou mujin no fafnir -> 原作:铳皇无尽的法夫纳
 parody:soukyuu no fafner -> 原作:苍穹之法芙娜
 parody:heaven burns red -> 原作:炽焰天穹
@@ -2266,7 +2266,7 @@ parody:kemono jihen -> 原作:怪物事变
 parody:oounabara to wadanohara -> 原作:大海原与大海原
 parody:zero escape -> 原作:极限脱出
 parody:araburu kisetsu no otome-domo yo -> 原作:骚动时节的少女们啊
-parody:yuusha party o tsuihou sareta beast tamer saikyoushu no nekomimi shoujo to deau -> 原作:被开除出勇者队伍的驯兽使，邂逅了最强种猫耳少女
+parody:yuusha party o tsuihou sareta beast tamer saikyoushu no nekomimi shoujo to deau -> 原作:被开除出勇者队伍的驯兽使
 parody:doukyuusei -> 原作:同级生
 parody:dohna dohna issho ni warui koto o shiyou -> 原作:多娜多娜一起干坏事吧
 parody:chizuru-chan kaihatsu nikki -> 原作:千鹤酱的开发日志
@@ -3110,6 +3110,8 @@ parody:sentai daishikkaku -> 原作:战队大失格
 parody:ulysses jeanne darc to renkin no kishi -> 原作:尤利西斯 贞德与炼金骑士
 parody:vtuber nandaga haishin kiriwasuretara densetsu ni natteta -> 原作:身为VTuber的我因为忘记关台而成了传说
 parody:party kara tsuiho sareta sono chiyushi jitsu wa saikyo ni tsuki -> 原作:被队伍驱逐的治愈师，其实是最强的
+parody:astrae oratio -> 原作:阿索拉：星之祈愿
+parody:power instinct -> 原作:豪血寺一族
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -3543,7 +3545,7 @@ character:kent -> 角色:肯特
 character:hammann -> 角色:哈曼
 character:mikasa -> 角色:三笠(鲐)
 character:st. louis -> 角色:圣路易斯
-character:san diego -> 角色:圣地亚哥(圣戴安娜)
+character:san diego -> 角色:圣地亚哥
 character:long island -> 角色:长岛
 character:javelin -> 角色:标枪
 character:nelson -> 角色:纳尔逊
@@ -5527,7 +5529,7 @@ character:amiya -> 角色:阿米娅
 character:regu -> 角色:雷古
 character:riko -> 角色:莉可
 character:six -> 角色:希斯
-character:maple -> 角色:梅普露 | 枫
+character:maple -> 角色:枫 | 梅普露
 character:nezuko kamado -> 角色:灶门祢豆子
 character:reina kousaka -> 角色:高坂丽奈
 character:kumiko oumae -> 角色:黄前久美子
@@ -5857,7 +5859,7 @@ character:kanata higa -> 角色:比嘉彼方
 character:narumi tooi -> 角色:远井成美
 character:ayasa tachibana -> 角色:立花彩纱
 character:leaf -> 角色:叶子
-character:diablo -> 角色:迪亚布罗（坂本拓真）
+character:diablo -> 角色:迪亚波罗
 character:rem galleu -> 角色:蕾姆·嘉蕾邬
 character:shera l. greenwood -> 角色:雪拉·L·古林伍德
 character:alicia crystella -> 角色:艾莉西亚·库里斯特拉
@@ -13207,6 +13209,26 @@ character:alexandra tamsanqa -> 角色:亚历珊德拉
 character:yashiro -> 角色:社
 character:elza -> 角色:艾莎
 character:jinako carigiri -> 角色:吉娜可·加里吉利
+character:elletear lou nebulis ix -> 角色:伊莉蒂雅·露·涅比利斯九世
+character:sisbell lou nebulis ix -> 角色:希丝贝尔·露·涅比利斯九世
+character:nene alkastone -> 角色:音音·阿卡斯通
+character:millavair lou nebulis viii -> 角色:米拉贝亚·露·涅比利斯八世
+character:miki hosokawa -> 角色:细川美树
+character:shia kijima -> 角色:木岛西亚
+character:china kousaka -> 角色:‌高坂千奈
+character:keiko sano -> 角色:佐野启子
+character:yomi sakashita -> 角色:阪下夜未
+character:erina niki -> 角色:二木艾莉娜
+character:yukino sakurai -> 角色:樱井雪乃
+character:kanade sakurai -> 角色:樱井奏
+character:mio kofune -> 角色:小舟澪
+character:leilidahna guillermo cohendia -> 角色:Leda（待编辑）
+character:rin ooyama -> 角色:大山凛
+character:krasia annerose -> 角色:克拉西亚·安涅萝洁
+character:ceras yanagida lilienfeld -> 角色:塞拉斯·柳田·利林费尔德
+character:chronoa -> 角色:克罗诺亚
+character:azuki -> 角色:红豆
+character:fran -> 角色:芙兰
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27575,6 +27597,15 @@ group:syrup -> 团队:シロップ
 group:pantsu hakanai -> 团队:パンツ儚い
 group:shikoutsubo -> 团队:シコウツボ
 group:wolf wan -> 团队:うるふわん
+group:nibiiro nostalgia -> 团队:鈍色ノスタルジア
+group:seki o shite mo shikori -> 团队:咳をしても、しこり
+group:mattari gozen -> 团队:まったり御膳
+group:strekoza -> 团队:ストレコ座
+group:teruism -> 团队:照イズム
+group:shuuchi no jijitsu -> 团队:シュウチのジジツ
+group:ganzenankokukan -> 团队:眼前暗黒感
+group:kenin -> 团队:嫌淫
+group:otonano omochiya -> 团队:大人のおもちや
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -43414,6 +43445,17 @@ artist:shikoutsubo -> 艺术家:シコウツボ
 artist:furry -> 艺术家:オルトロスは恋がしたい
 artist:un equals shokutarou -> 艺术家:うん＝食太郎
 artist:ninoji -> 艺术家:にのじ
+artist:rinon9 -> 艺术家:riNon9
+artist:kanekokun -> 艺术家:かねこくん
+artist:sisukowon -> 艺术家:死すこをん
+artist:mattari yufi -> 艺术家:まったりユフィ
+artist:arakige tanji -> 艺术家:荒木出丹治
+artist:ueumi elio -> 艺术家:上海エリオ
+artist:takamura -> 艺术家:タカムラ
+artist:shouko -> 艺术家:消弧
+artist:tinp0ginginmaru -> 艺术家:珍宝銀銀丸
+artist:guluco -> 艺术家:GuLuco
+artist:ico plus -> 艺术家:ICO+
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
@@ -43592,6 +43634,7 @@ cosplayer:nangong -> Coser:南宫
 cosplayer:shika xiaolu lu -> Coser:Shika小鹿鹿
 cosplayer:qiuhe keji -> Coser:秋和柯基
 cosplayer:tiny asa -> Coser:Tiny Asa
+cosplayer:qisikuai wii -> Coser:起司块wii
 male:age progression -> 男性:年龄增长
 male:age regression -> 男性:返老还童
 male:dilf -> 男性:熟男
@@ -44808,7 +44851,9 @@ other:dakimakura -> 其他:抱枕
 other:time stop -> 其他:时间停止⏱️
 other:3d -> 其他:3D
 other:3d imageset -> 其他:3D图片集
+other:3d non-h -> 其他:3D非H
 other:ai generated -> 其他:AI生成
+other:ai non-h -> 其他:AI非H
 other:anaglyph -> 其他:红蓝3D
 other:animated -> 其他:动图
 other:comic -> 其他:西方漫画
