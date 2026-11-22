@@ -494,7 +494,7 @@ parody:kino no tabi -> 原作:奇诺之旅
 parody:infinite ryvius -> 原作:无限的未知
 parody:machine robo -> 原作:天威勇士
 parody:rage of bahamut -> 原作:巴哈姆特之怒
-parody:kono naka ni hitori imouto ga iru -> 原作:其中1个是妹妹
+parody:kono naka ni hitori imouto ga iru -> 原作:三人行必有我妹
 parody:sailor moon -> 原作:美少女战士
 parody:dog days -> 原作:犬勇者物语
 parody:onegai teacher -> 原作:拜托了☆老师
@@ -975,7 +975,7 @@ parody:tales of -> 原作:传说
 parody:tales of phantasia -> 原作:幻想传说
 parody:tales of destiny -> 原作:宿命传说
 parody:tales of eternia -> 原作:永恒传说
-parody:tales of symphonia -> 原作:仙乐传说
+parody:tales of symphonia -> 原作:仙乐传说系列
 parody:tales of rebirth -> 原作:重生传说
 parody:tales of legendia -> 原作:遗迹传说
 parody:tales of the abyss -> 原作:深渊传说
@@ -1692,7 +1692,7 @@ parody:grand blue -> 原作:碧蓝之海
 parody:blue submarine no. 6 -> 原作:青之6号
 parody:jaku-chara tomozaki-kun -> 原作:弱势角色友崎君
 parody:aikatsu friends -> 原作:偶活学园Friends！
-parody:jahy-sama wa kujikenai -> 原作:贾希大人不气馁
+parody:jahy-sama wa kujikenai -> 原作:迦希女王不会放弃
 parody:ling long incarnation -> 原作:灵笼:INCARNATION
 parody:kouyoku senki exs-tia -> 原作:光翼战姬EXS-TIA
 parody:assault lily -> 原作:突击莉莉
@@ -2783,7 +2783,7 @@ parody:meitantei precure -> 原作:名侦探光之美少女！
 parody:chou kaguya-hime -> 原作:超时空辉夜姬
 parody:mono -> 原作:Mono
 parody:yano-kun no futsuu no hibi -> 原作:矢野同学的普通日常
-parody:kpop demon hunters -> 原作:Kpop 猎魔女团
+parody:kpop demon hunters -> 原作:K-Pop 猎魔女团
 parody:nihon e youkoso elf-san. -> 原作:精灵来日
 parody:final fantasy xvi -> 原作:最终幻想16
 parody:armored core -> 原作:装甲核心
@@ -3112,6 +3112,17 @@ parody:vtuber nandaga haishin kiriwasuretara densetsu ni natteta -> 原作:身�
 parody:party kara tsuiho sareta sono chiyushi jitsu wa saikyo ni tsuki -> 原作:被队伍驱逐的治愈师，其实是最强的
 parody:astrae oratio -> 原作:阿索拉：星之祈愿
 parody:power instinct -> 原作:豪血寺一族
+parody:phantom blade -> 原作:影之刃
+parody:fukai ni nemuru oujo no abaddon -> 原作:沉睡于腐界的王女
+parody:aishiteruze baby -> 原作:爱你宝贝
+parody:les sisters -> 原作:花样姐妹
+parody:the golden girls -> 原作:黄金女郎
+parody:corpse bride -> 原作:僵尸新娘
+parody:fire emblem fortunes weave -> 原作:火焰之纹章 万紫千红
+parody:robokko beaton -> 原作:百宝星君
+parody:yadamon -> 原作:小讨厌
+parody:ninja to gokudou -> 原作:忍者与极道
+parody:servamp -> 原作:吸血鬼仆人
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -4309,7 +4320,7 @@ character:nick wilde -> 角色:狐尼克
 character:jack savage -> 角色:野蛮杰克
 character:chief bogo -> 角色:蛮牛局长
 character:bonnie hopps -> 角色:兔邦妮
-character:nagi -> 角色:薙
+character:nagi -> 角色:薙 | 凪
 character:zange -> 角色:忏悔
 character:jin mikuriya -> 角色:御厨仁
 character:tsugumi aoba -> 角色:青叶鸫
@@ -6478,7 +6489,7 @@ character:mutsumi otohime -> 角色:乙姬睦美
 character:shinobu maehara -> 角色:前原忍
 character:naru narusegawa -> 角色:成濑川奈留
 character:meidri -> 角色:梅朵莉
-character:crimvael -> 角色:克莉姆
+character:crimvael -> 角色:可利姆
 character:samus aran -> 角色:萨姆斯·亚兰
 character:otome saotome -> 角色:早乙女乙女
 character:melusine -> 角色:美露莘(梅柳齐娜)
@@ -6525,7 +6536,7 @@ character:mare s. ephemeral -> 角色:梅娅·S·艾菲梅拉尔
 character:loid forger -> 角色:劳埃德·福杰
 character:anna yamada -> 角色:山田杏奈
 character:kyoutarou ichikawa -> 角色:市川京太郎
-character:pramanix -> 角色:初雪 (明日方舟)
+character:pramanix -> 角色:初雪
 character:medaka kurokami -> 角色:黑神目泷
 character:miss crane -> 角色:鹤小姐
 character:mordred -> 角色:莫德雷德
@@ -6711,7 +6722,7 @@ character:kroos -> 角色:克洛丝
 character:gavial -> 角色:嘉维尔
 character:vigna -> 角色:红豆
 character:glaucus -> 角色:格劳克斯
-character:vermeil -> 角色:红云 | 维尔梅
+character:vermeil -> 角色:维尔梅 | 红云
 character:ansel -> 角色:安赛尔
 character:ceylon -> 角色:锡兰
 character:sicily von claude -> 角色:西希莉·冯·克洛德
@@ -8699,7 +8710,7 @@ character:minami fuyuki -> 角色:冬木美波
 character:wendy marvell -> 角色:温蒂·玛贝尔
 character:helia -> 角色:赫丽雅
 character:genichiro ashina -> 角色:苇名弦一郎
-character:kuro -> 角色:神子九郎
+character:kuro -> 角色:库洛
 character:nobeta -> 角色:诺贝塔
 character:rachel alucard -> 角色:雷其儿·阿尔卡特
 character:sakura ritsuki -> 角色:樱凛月
@@ -9365,7 +9376,7 @@ character:kaoruko waguri -> 角色:和栗薰子
 character:akari watanabe -> 角色:渡边星
 character:vermouth -> 角色:贝尔摩得（苦艾酒）
 character:kiyotaka ayanokouji -> 角色:绫小路清隆
-character:touka kirishima -> 角色:霧嶋董香
+character:touka kirishima -> 角色:雾岛董香
 character:mini yaemori -> 角色:八重森弥妮
 character:angelina -> 角色:安洁莉娜
 character:ban -> 角色:班
@@ -11458,7 +11469,7 @@ character:zhu zhuqing -> 角色:朱竹清
 character:ning rongrong -> 角色:宁荣荣
 character:bibi dong -> 角色:比比东
 character:shizuku murasaki -> 角色:小滴·紫
-character:karin kurosaki -> 角色:黑崎真咲
+character:karin kurosaki -> 角色:黑崎夏梨
 character:bokoblin -> 角色:波克布林
 character:gu yuena -> 角色:古月娜
 character:azuchi momo -> 角色:安土桃
@@ -12376,7 +12387,7 @@ character:anissa -> 角色:安妮莎
 character:allen the alien -> 角色:外星人艾伦
 character:kate cha -> 角色:分身凯特
 character:mark grayson -> 角色:无敌少侠
-character:amanda -> 角色:怪兽女孩
+character:amanda -> 角色:阿曼达
 character:vill-v -> 角色:维尔薇
 character:deedlit -> 角色:蒂德莉特
 character:welt yang -> 角色:瓦尔特•杨
@@ -12896,7 +12907,7 @@ character:youko utou -> 角色:乌头尾阳子
 character:togawa nonoha -> 角色:十河野乃花
 character:flora sakutou -> 角色:芙萝拉·萨克多
 character:lastismoon -> 角色:拉丝蒂丝姆
-character:typhoeus -> 角色:堤丰
+character:typhoeus -> 角色:提弗洛斯
 character:lindverne sunbringer -> 角色:林德薇恩·挽昼
 character:finne von kleinert -> 角色:菲妮·冯·克莱纳特
 character:kyoka kitahara -> 角色:北原镜华
@@ -13229,6 +13240,105 @@ character:ceras yanagida lilienfeld -> 角色:塞拉斯·柳田·利林费尔德
 character:chronoa -> 角色:克罗诺亚
 character:azuki -> 角色:红豆
 character:fran -> 角色:芙兰
+character:akiko kamimura -> 角色:神村秋子
+character:xukong -> 角色:虚空
+character:severus snape -> 角色:西弗勒斯·斯内普
+character:sen no rikyuu -> 角色:千利休/驹姬
+character:ado -> 角色:Ado
+character:noa izumi -> 角色:泉野明
+character:petra gurin -> 角色:佩特拉·古凛
+character:leivinia birdway -> 角色:‌蕾薇妮雅·柏德蔚
+character:sephiroth -> 角色:萨菲罗斯
+character:himari ishikura -> 角色:石仓阳鞠
+character:maho sakuramori -> 角色:樱森真帆
+character:homura yamanobe -> 角色:山之边焰
+character:kippei kazama -> 角色:风间桔平
+character:mia suzumori -> 角色:铃森未亚
+character:rikana mizuishi -> 角色:水石里奏
+character:seijirou domon -> 角色:土门圣二郎
+character:yachika hino -> 角色:日野八千花
+character:kanji tatsumi -> 角色:巽完二
+character:blanche devereaux -> 角色:布兰奇·德弗罗
+character:victoria everglot -> 角色:维多利亚·埃弗格特
+character:astromancer barbeloth trismegistus -> 角色:亚斯妥曼瑟
+character:yhwach -> 角色:友哈巴赫
+character:lyme -> 角色:莱姆
+character:sayumi ootori -> 角色:鸿纱由美
+character:queen novo -> 角色:诺沃女王
+character:minato umiji -> 角色:海路凑
+character:nanami gonokami -> 角色:护守七海
+character:kanae miyauchi -> 角色:宫內加奈惠
+character:jin kagemori -> 角色:影森仁
+character:migi -> 角色:右
+character:jp -> 角色:约翰·彼德罗维奇
+character:lucius malfoy -> 角色:卢修斯·马尔福
+character:peritya -> 角色:佩里缇亚
+character:talo -> 角色:塔罗
+character:koi inui -> 角色:戌亥鲤
+character:kuro-chan -> 角色:酷乐猫
+character:midorigaki -> 角色:Midorigaki
+character:kyoko tanaami -> 角色:田名京子
+character:dr. hell -> 角色:地狱博士
+character:sayaka yumi -> 角色:弓沙也加
+character:maribel rozzo -> 角色:玛莉安贝尔·罗素
+character:betsy wilkins -> 角色:贝琪·威尔金斯
+character:yasuko takane -> 角色:高根康子
+character:mebuki yamashi -> 角色:山师芽吹
+character:rune yamauchi -> 角色:山内瑠音
+character:daia yahiro -> 角色:八寻大空
+character:spritzee -> 角色:粉香香
+character:toucannon -> 角色:铳嘴大鸟
+character:manaphy -> 角色:玛纳霏
+character:shadowcat -> 角色:凯蒂·普莱德（幻影猫）
+character:isshin kurosaki -> 角色:黑崎一心
+character:kisuke urahara -> 角色:浦原喜助‌
+character:yang nari -> 角色:杨娜丽
+character:lucy tsukioka -> 角色:月丘露西
+character:tiaplate -> 角色:蒂雅普雷特
+character:milky -> 角色:米尔琪
+character:demia duodectet -> 角色:迪米亚·杜欧德克特
+character:jahy -> 角色:迦希大人
+character:shikanosuke uehara -> 角色:上原鹿之助
+character:chess belle -> 角色:琪丝·贝尔
+character:clive rosfield -> 角色:克莱夫·罗兹菲尔德
+character:kanaut nishe -> 角色:银海渡尼采
+character:stygian zinogre -> 角色:狱狼龙
+character:jezzi -> 角色:杰西
+character:black rose dragon -> 角色:黑蔷薇龙
+character:dupin -> 角色:拉比耶尔
+character:mit3uri -> 角色:三理Mit3uri
+character:tracey de santa -> 角色:崔西·迪圣塔
+character:nerona imu -> 角色:奈罗纳·伊姆圣
+character:i-36 -> 角色:伊-36
+character:rumi kang -> 角色:鲁米·康
+character:abyssal lagiacrus -> 角色:冥海龙‌
+character:meowstic -> 角色:超能妙喵
+character:mega meowstic -> 角色:Mega超能妙喵
+character:karen myouraku -> 角色:明乐可怜
+character:tsubasa hanemoto -> 角色:羽咋翼
+character:bennington -> 角色:本宁顿
+character:flasher -> 角色:松鲷
+character:jarnbaroinn -> 角色:铁角号
+character:hitoka yachi -> 角色:谷地仁花
+character:senjumaru shutara -> 角色:修多罗千手丸
+character:nika nanaura -> 角色:尼卡·七浦
+character:chuatury panlunch -> 角色:‌雀丘利·潘兰杞
+character:nareko michigami -> 角色:道神驯子
+character:linna yamazaki -> 角色:山崎莉娜
+character:iseria -> 角色:伊赛丽亚
+character:maron -> 角色:玛伦
+character:sorashina sopia -> 角色:宙科索菲亚
+character:bloody queen -> 角色:贝拉夫人
+character:senri ayumu -> 角色:千凛步
+character:urara haruhina -> 角色:春雏丽
+character:haine ichimiya -> 角色:一宫灰音
+character:shirika gokokuin -> 角色:希莉卡·护国院
+character:mahiru shirota -> 角色:城田真昼
+character:sleepy ash -> 角色:小黑
+character:marguerite breuil -> 角色:玛格丽特·布雷伊
+character:akio furukawa -> 角色:古河秋生
+character:rie nishina -> 角色:仁科理惠
+character:sugisaka -> 角色:杉坂
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27606,6 +27716,11 @@ group:shuuchi no jijitsu -> 团队:シュウチのジジツ
 group:ganzenankokukan -> 团队:眼前暗黒感
 group:kenin -> 团队:嫌淫
 group:otonano omochiya -> 团队:大人のおもちや
+group:buchiyama melon peach -> 团队:ぶちやまメロンピーチ
+group:lyrical seeki -> 团队:リリカルセーキ
+group:oden ohgan -> 团队:おでんオーガン
+group:favoritetrick -> 团队:FavoriteTrick!
+group:denki zenzai -> 团队:電気ぜんざい
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -43456,6 +43571,18 @@ artist:shouko -> 艺术家:消弧
 artist:tinp0ginginmaru -> 艺术家:珍宝銀銀丸
 artist:guluco -> 艺术家:GuLuco
 artist:ico plus -> 艺术家:ICO+
+artist:buchiyama buchio -> 艺术家:ぶちやまぶちお
+artist:godou kotarou -> 艺术家:悟道琥太郎
+artist:hayaa ruki -> 艺术家:早亜ルキ
+artist:koshian -> 艺术家:こしあん
+artist:daien -> 艺术家:大焔
+artist:taki jawa -> 艺术家:たきじゃわ
+artist:akipeko -> 艺术家:あきぺこ
+artist:makosho -> 艺术家:まこしょ
+artist:kota maru -> 艺术家:こーた。
+artist:ishikawa hideyuki -> 艺术家:石川秀幸
+artist:shigureni -> 艺术家:とりのしぐれに
+artist:vchan -> 艺术家:Vchan
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
@@ -43635,6 +43762,7 @@ cosplayer:shika xiaolu lu -> Coser:Shika小鹿鹿
 cosplayer:qiuhe keji -> Coser:秋和柯基
 cosplayer:tiny asa -> Coser:Tiny Asa
 cosplayer:qisikuai wii -> Coser:起司块wii
+cosplayer:cheese egg0v0 -> Coser:芝心蛋奶烧
 male:age progression -> 男性:年龄增长
 male:age regression -> 男性:返老还童
 male:dilf -> 男性:熟男
