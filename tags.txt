@@ -565,7 +565,7 @@ parody:langrisser -> 原作:梦幻模拟战
 parody:slayers -> 原作:秀逗魔导士
 parody:grendizer -> 原作:UFO机器人 古连泰沙
 parody:keroro gunsou -> 原作:Keroro军曹
-parody:sakura taisen -> 原作:樱花大战
+parody:sakura taisen -> 原作:樱花大战系列
 parody:saint seiya -> 原作:圣斗士星矢
 parody:agent aika -> 原作:海底娇娃蓝华
 parody:city hunter -> 原作:城市猎人
@@ -1171,7 +1171,7 @@ parody:cooking papa -> 原作:妙厨老爹
 parody:rumble roses -> 原作:火爆玫瑰
 parody:genshiken -> 原作:现视研
 parody:pia carrot e youkoso -> 原作:欢迎来到Pia Carrot!!
-parody:pia carrot e youkoso 2 -> 原作:欢迎来到Pia Carrot!!2
+parody:pia carrot e youkoso 2 -> 原作:欢迎来到咖啡屋2
 parody:pia carrot e youkoso 3 -> 原作:欢迎来到Pia Carrot!!3
 parody:bokutachi wa benkyou ga dekinai -> 原作:我们真的学不来
 parody:netoge no yome wa onnanoko ja nai to omotta -> 原作:线上游戏的老婆不可能是女生？
@@ -13339,6 +13339,15 @@ character:marguerite breuil -> 角色:玛格丽特·布雷伊
 character:akio furukawa -> 角色:古河秋生
 character:rie nishina -> 角色:仁科理惠
 character:sugisaka -> 角色:杉坂
+character:entelechia -> 角色:隐德来希
+character:mochiko kogane -> 角色:小金萌智子
+character:suzunami -> 角色:凉波
+character:ayame nanakado -> 角色:七棱菖蒲
+character:shinei nouzen -> 角色:辛耶·诺赞
+character:absalom -> 角色:阿布萨罗姆
+character:mirio togata -> 角色:通行百万
+character:thirty-seven -> 角色:37（赫尔墨斯之星）
+character:eagle -> 角色:小春雀儿
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -14097,7 +14106,7 @@ group:ichigosize -> 团队:いちごさいず
 group:bakutaso switch -> 团队:爆タソスイッチ
 group:miyuuhodoh -> 团队:美游穗堂
 group:7cm -> 团队:7センチ
-group:nisemididoronokai -> 团队:伪MIDI泥の会
+group:nisemididoronokai -> 团队:偽MIDI泥の会
 group:veronica no ha -> 团队:ヴェロニカの歯
 group:jet-black baselarde -> 团队:漆黒のバゼラード
 group:juicebox koujou -> 团队:ジュースボックス工場
@@ -19754,7 +19763,7 @@ group:karen soft -> 团队:可憐ソフト
 group:karibian -> 团队:かりび庵
 group:karikari bacon -> 团队:カリカリベーコン
 group:karin -> 团队:Karin
-group:karintou -> 团队:かりん党
+group:karintou -> 团队:カリン糖
 group:karitara kaesu -> 团队:かりたらかえす
 group:karma laboratory -> 团队:業-karma-Laboratory
 group:karoyaka step -> 团队:かろやかステップ
@@ -27721,6 +27730,15 @@ group:lyrical seeki -> 团队:リリカルセーキ
 group:oden ohgan -> 团队:おでんオーガン
 group:favoritetrick -> 团队:FavoriteTrick!
 group:denki zenzai -> 团队:電気ぜんざい
+group:katanashi apollo -> 团队:かたなし・アポロ
+group:ntr kyoudan -> 团队:NTR教团
+group:nakayoshi okashidou -> 团队:仲よしおかし堂
+group:kiraku no hoshi -> 团队:喜楽の星
+group:kaiman sb -> 团队:カイマンSB
+group:nigbwenomori -> 团队:ニベクヴェの森
+group:akane soft -> 团队:あかねそふと
+group:cosken -> 团队:コス研
+group:ryoumusubi enmusubi -> 团队:两结缘结 (両結縁結)
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -43583,6 +43601,25 @@ artist:kota maru -> 艺术家:こーた。
 artist:ishikawa hideyuki -> 艺术家:石川秀幸
 artist:shigureni -> 艺术家:とりのしぐれに
 artist:vchan -> 艺术家:Vchan
+artist:pen -> 艺术家:pen姉
+artist:satou teigi -> 艺术家:佐藤ていぎ
+artist:rapapa -> 艺术家:らぱぱ
+artist:sazanami wasabi -> 艺术家:漣和寂
+artist:hanput -> 艺术家:ハンプt
+artist:sy 3-gou -> 艺术家:えすわい3号
+artist:shigushiro -> 艺术家:しぐしろ
+artist:tebasaki nobuo -> 艺术家:てばさきのぶお
+artist:kentie -> 艺术家:ケンティ
+artist:neriyume yuna -> 艺术家:練り夢ゆな
+artist:tsutsuji -> 艺术家:筒蒔
+artist:maya -> 艺术家:まや
+artist:kaiman -> 艺术家:カイマン
+artist:hippotam -> 艺术家:ひぽたむ
+artist:qiushu -> 艺术家:囚书
+artist:wazuchi nao -> 艺术家:わづち直
+artist:setsunai -> 艺术家:せつない
+artist:harukaze setsuna -> 艺术家:春风刹那 (はるかぜせつな)
+artist:kiryuuji ryuuji -> 艺术家:桐生寺リュウジ
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
@@ -44260,7 +44297,7 @@ male:tickling -> 男性:挠痒
 male:bondage -> 男性:束缚
 male:fanny packing -> 男性:人肉腰包
 male:harness -> 男性:挽具
-male:shibari -> 男性:捆绑
+male:shibari -> 男性:绳缚
 male:stuck in wall -> 男性:卡在墙上
 male:suspended -> 男性:悬空
 male:abortion -> 男性:堕胎
@@ -44866,7 +44903,7 @@ female:tickling -> 女性:挠痒
 female:bondage -> 女性:束缚
 female:fanny packing -> 女性:人肉腰包
 female:harness -> 女性:挽具
-female:shibari -> 女性:捆绑
+female:shibari -> 女性:绳缚
 female:stuck in wall -> 女性:卡在墙上
 female:suspended -> 女性:悬空
 female:abortion -> 女性:堕胎
