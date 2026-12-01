@@ -3123,6 +3123,9 @@ parody:robokko beaton -> 原作:百宝星君
 parody:yadamon -> 原作:小讨厌
 parody:ninja to gokudou -> 原作:忍者与极道
 parody:servamp -> 原作:吸血鬼仆人
+parody:moonlight omoide no hajimari -> 原作:MoonLight ～回忆的开始～
+parody:izure saikyou no renkinjutsushi -> 原作:迟早是最强的炼金术师？
+parody:magic maker -> 原作:异世界魔法的制作方法
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -13348,6 +13351,31 @@ character:absalom -> 角色:阿布萨罗姆
 character:mirio togata -> 角色:通行百万
 character:thirty-seven -> 角色:37（赫尔墨斯之星）
 character:eagle -> 角色:小春雀儿
+character:yuuri hinuma -> 角色:氷沼悠理
+character:hotaru shiomi -> 角色:汐见萤
+character:minamo madoka -> 角色:水面円香
+character:shirasa ayane -> 角色:白砂绫音
+character:sofia sylphid -> 角色:苏菲亚·西尔芙
+character:yuzu edel -> 角色:柚子·爱德尔
+character:juis kojika -> 角色:小鹿爵斯
+character:mashu kuon -> 角色:久远舞珠
+character:oboro shintou -> 角色:神刀胧
+character:tomomi isomura -> 角色:矶村和美
+character:gokusai kaibi -> 角色:狱彩海美
+character:mayuki kotobuki -> 角色:琴吹真雪
+character:chao ho -> 角色:肇和
+character:nacht -> 角色:娜哈特
+character:kohari sakimiya -> 角色:咲宫小针
+character:helly lewis -> 角色:海莉·露易丝
+character:selena lewis -> 角色:瑟蕾娜·露易丝
+character:wulfenite -> 角色:钼铅
+character:suzuna tsuzuri -> 角色:铃鸣缀
+character:gigi murin -> 角色:琪琪·沐林
+character:hiodoshi ao -> 角色:火威青
+character:mizumiya su -> 角色:水宫枢
+character:a-chan -> 角色:友人A
+character:amagai ruka -> 角色:雨海露卡
+character:suoming -> 角色:锁暝
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27739,6 +27767,9 @@ group:nigbwenomori -> 团队:ニベクヴェの森
 group:akane soft -> 团队:あかねそふと
 group:cosken -> 团队:コス研
 group:ryoumusubi enmusubi -> 团队:两结缘结 (両結縁結)
+group:polier kitchen -> 团队:ぽりえるキッチン
+group:osiris pictures -> 团队:オシリスピクチャーズ
+group:nemunoya -> 团队:ねむのや
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -43620,6 +43651,11 @@ artist:wazuchi nao -> 艺术家:わづち直
 artist:setsunai -> 艺术家:せつない
 artist:harukaze setsuna -> 艺术家:春风刹那 (はるかぜせつな)
 artist:kiryuuji ryuuji -> 艺术家:桐生寺リュウジ
+artist:nobu nyan -> 艺术家:ノブ猫
+artist:fuuna -> 艺术家:ふうな
+artist:howdy -> 艺术家:はうでぃ
+artist:shirayama lin -> 艺术家:白山凛
+artist:fuseya niwaka -> 艺术家:伏夜俄
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
