@@ -3126,6 +3126,7 @@ parody:servamp -> 原作:吸血鬼仆人
 parody:moonlight omoide no hajimari -> 原作:MoonLight ～回忆的开始～
 parody:izure saikyou no renkinjutsushi -> 原作:迟早是最强的炼金术师？
 parody:magic maker -> 原作:异世界魔法的制作方法
+parody:azur promilia -> 原作:蓝色星原:旅谣
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -7576,7 +7577,7 @@ character:m1 garand -> 角色:M1加兰德
 character:9a-91 -> 角色:9A-91
 character:ameli -> 角色:阿梅利
 character:m200 -> 角色:M200 | 夏安
-character:kar98k -> 角色:Kar98k
+character:kar98k -> 角色:Kar98k | 莉丝贝特
 character:ots-12 -> 角色:OTs-12
 character:tmp -> 角色:TMP | 哈卜茜
 character:fn five-seven -> 角色:FN-57
@@ -13376,6 +13377,12 @@ character:mizumiya su -> 角色:水宫枢
 character:a-chan -> 角色:友人A
 character:amagai ruka -> 角色:雨海露卡
 character:suoming -> 角色:锁暝
+character:saika magoichi -> 角色:杂贺孙一
+character:abby -> 角色:阿比
+character:metsa -> 角色:米砂
+character:shalle ensys -> 角色:夏儿·恩希斯
+character:prune -> 角色:布伦妮
+character:morpheus -> 角色:莫菲丝 | 墨菲斯
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27770,6 +27777,7 @@ group:ryoumusubi enmusubi -> 团队:两结缘结 (両結縁結)
 group:polier kitchen -> 团队:ぽりえるキッチン
 group:osiris pictures -> 团队:オシリスピクチャーズ
 group:nemunoya -> 团队:ねむのや
+group:lesson wonder -> 团队:れっすんわんだ
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -27963,7 +27971,7 @@ artist:anko -> 艺术家:あん子 | あんこ
 artist:kohaku. -> 艺术家:こはく。
 artist:kousaka jun -> 艺术家:香坂纯
 artist:gerotan -> 艺术家:げろたん
-artist:kozakura kumaneko -> 艺术家:小樱クマネコ
+artist:kozakura kumaneko -> 艺术家:小桜クマネコ
 artist:distance -> 艺术家:DISTANCE
 artist:kawaraya a-ta -> 艺术家:瓦屋A太
 artist:usou -> 艺术家:雨草
@@ -43106,7 +43114,7 @@ artist:sukebe rakugaki -> 艺术家:sukebe rakugaki
 artist:endo saya -> 艺术家:円堂さや
 artist:jigoku no dentaku -> 艺术家:地獄の電卓
 artist:lancer -> 艺术家:らんすer
-artist:3x3 -> 艺术家:3×3(さざん)
+artist:3x3 -> 艺术家:3×3
 artist:rara -> 艺术家:rara
 artist:sakanaya -> 艺术家:sakanaya
 artist:jimpu6 -> 艺术家:JimPu6
@@ -43656,6 +43664,13 @@ artist:fuuna -> 艺术家:ふうな
 artist:howdy -> 艺术家:はうでぃ
 artist:shirayama lin -> 艺术家:白山凛
 artist:fuseya niwaka -> 艺术家:伏夜俄
+artist:goliath harada -> 艺术家:ゴライアス原田
+artist:kyoukei -> 艺术家:狂鶏
+artist:uncow -> 艺术家:暗稿
+artist:shinogiri zun -> 艺术家:忍桐ずん
+artist:panda ekisu -> 艺术家:パンダエキス
+artist:bavarois-bass -> 艺术家:ババロアバス
+artist:kanieda -> 艺术家:かにえだ
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
