@@ -2476,7 +2476,7 @@ parody:super gals -> 原作:辣妹当家
 parody:geten no hana -> 原作:下天之华
 parody:closers -> 原作:封印者
 parody:maou no ore ga dorei elf o yome ni shitanda ga dou medereba ii -> 原作:身为魔王的我娶了奴隶精灵为妻，该如何表白我的爱？
-parody:girumasu -> 原作:虽然是公会柜台小姐，但是因为讨厌加班所以要去单挑BOSS
+parody:girumasu -> 原作:虽然是公会柜台小姐
 parody:crusher joe -> 原作:宇宙先锋
 parody:puella magi suzune magica -> 原作:魔法少女铃音
 parody:senjou no fuga -> 原作:战场的赋格曲
@@ -3051,7 +3051,7 @@ parody:natsuiro no kowaremono -> 原作:夏色的易碎品
 parody:clover days -> 原作:四叶草的约定
 parody:wet -> 原作:终极女猎人
 parody:uchi no shishou wa shippo ga nai -> 原作:我家师傅没有尾巴
-parody:energy kyouka -> 原作:えなじぃキョーカ
+parody:energy kyouka -> 原作:ENERGY杏佳
 parody:isekai shikkaku -> 原作:异世界失格
 parody:saikyou degarashi ouji no anyaku teii arasoi -> 原作:最强废渣皇子暗中活跃于帝位之争
 parody:maebashi witches -> 原作:前桥魔女
@@ -3127,6 +3127,18 @@ parody:moonlight omoide no hajimari -> 原作:MoonLight ～回忆的开始～
 parody:izure saikyou no renkinjutsushi -> 原作:迟早是最强的炼金术师？
 parody:magic maker -> 原作:异世界魔法的制作方法
 parody:azur promilia -> 原作:蓝色星原:旅谣
+parody:tensei shita daiseijo wa seijo de aru koto wo hitakakusu -> 原作:转生了的大圣女，拼死隐瞒自己身为圣女的身份
+parody:tsuihou sareta cheat fuyo majutsushi -> 原作:被流放的开挂魔术师讴歌随心所欲第二人生
+parody:madan no ichi -> 原作:魔男伊奇
+parody:kanojo no tomodachi -> 原作:女友的朋友
+parody:sekai saikyou no kouei -> 原作:世界最强后卫 ～迷宫国的新人探索者～
+parody:reiwa no dara-san -> 原作:令和妖神斑小姐
+parody:resonance solstice -> 原作:雷索纳斯
+parody:mob kara hajimaru tansaku eiyuutan -> 原作:从路人角色开始的探索英雄谭
+parody:ameku takao no suiri karte -> 原作:天久鹰央的推理病历表
+parody:shuukan watashi no onii-chan -> 原作:周刊 我最爱的哥哥
+parody:figure 17 -> 原作:宇宙人形 17
+parody:licca vignette -> 原作:丽佳娃娃
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -5757,7 +5769,7 @@ character:stephanie -> 角色:史蒂芬妮
 character:stephanie dola -> 角色:史蒂芬妮·多拉
 character:jibril -> 角色:吉普莉尔
 character:sora -> 角色:空 | 小空 | 索拉
-character:chizuru ichinose -> 角色:一之濑千鹤（水原千鹤）
+character:chizuru ichinose -> 角色:水原千鹤
 character:kazuya kinoshita -> 角色:木之下和也
 character:sukoya kana -> 角色:健屋花那
 character:makaino ririmu -> 角色:魔界之莉莉姆
@@ -9185,7 +9197,7 @@ character:kendall perkins -> 角色:肯黛尔·柏金
 character:amane suou -> 角色:周防天音
 character:eblana dublinn -> 角色:死芒
 character:yukime -> 角色:雪女
-character:haruhime sanjouno -> 角色:春姬
+character:haruhime sanjouno -> 角色:三条野春姬
 character:sharon holygrail -> 角色:莎朗·霍莉格雷尔
 character:kisara -> 角色:木更
 character:anira -> 角色:阿妮拉
@@ -11177,7 +11189,7 @@ character:mondo oowada -> 角色:大和田纹土
 character:yasuhiro hagakure -> 角色:叶隐康比吕
 character:chihiro fujisaki -> 角色:不二咲千寻
 character:byakuya togami -> 角色:十神白夜
-character:villhaze -> 角色:薇儿赫泽
+character:villhaze -> 角色:薇儿海丝
 character:liu fei -> 角色:柳菲
 character:gu xun er -> 角色:萧薰儿
 character:xuan yi -> 角色:玄衣
@@ -13383,6 +13395,77 @@ character:metsa -> 角色:米砂
 character:shalle ensys -> 角色:夏儿·恩希斯
 character:prune -> 角色:布伦妮
 character:morpheus -> 角色:莫菲丝 | 墨菲斯
+character:cirucci sanderwicci -> 角色:缇鲁蒂·桑达薇琪
+character:fia ruud -> 角色:菲娅·鲁德
+character:elma willrose -> 角色:艾尔玛·维尔罗兹
+character:lily flambert -> 角色:莉莉·法兰贝尔
+character:margaret els -> 角色:玛格丽特·艾尔斯
+character:urara unrinin -> 角色:云林院乌拉拉
+character:desscaras -> 角色:黛丝卡菈思
+character:rin sawaki -> 角色:佐胁凛
+character:karina -> 角色:卡莉娜
+character:kozue fukuga -> 角色:福贺梢
+character:kaori koga -> 角色:古河香织
+character:tomoko yoshioka -> 角色:吉冈智子
+character:yukine mizumori -> 角色:水守雪音
+character:louisa falmel -> 角色:露易莎·法尔梅尔
+character:kyouka igarashi -> 角色:五十岚镜花
+character:gordia -> 角色:格尔黛
+character:kaoru misogiya -> 角色:三十木谷薰
+character:panam palmer -> 角色:帕南·帕尔默
+character:judy alvarez -> 角色:朱迪·阿尔瓦雷兹
+character:barasuishou -> 角色:蔷薇水晶
+character:morenn -> 角色:莫丽恩
+character:matsurika nagamori -> 角色:永守茉莉花
+character:tsukimi shimakoshi -> 角色:岛越月望
+character:ena harumi -> 角色:阳见惠凪
+character:charioce xvii -> 角色:夏利欧斯17世
+character:nina drango -> 角色:妮娜·多朗哥
+character:kazuomi hosen -> 角色:宝泉和臣
+character:delphine -> 角色:戴菲恩·温德米尔
+character:manami uruwashi -> 角色:云类鹫麻奈美
+character:mandy russell -> 角色:曼迪·罗素
+character:umise yotsuha -> 角色:海妹四叶
+character:frankensteins monster -> 角色:弗兰肯斯坦
+character:nurse harrow -> 角色:亥芮护士
+character:selimiye -> 角色:塞利米耶
+character:ingraham -> 角色:英格拉罕
+character:ilona -> 角色:伊洛娜
+character:lainie cyan -> 角色:蕾妮·席昂
+character:ayame shaga -> 角色:著莪菖蒲
+character:ume shiraume -> 角色:白梅梅
+character:sen yarizui -> 角色:枪水仙
+character:you satou -> 角色:佐藤洋
+character:asebi inoue -> 角色:井上马醉木
+character:hana oshiroi -> 角色:白粉花
+character:raika shinohara -> 角色:篠原来夏
+character:shouko igarashi -> 角色:五十岚翔子
+character:karin yuuki -> 角色:结城夏凛
+character:yukihime -> 角色:雪姬
+character:kirie sakurame -> 角色:樱雨桐衣
+character:kuroumaru tokisaka -> 角色:时坂九郎丸
+character:touta konoe -> 角色:近卫刀太
+character:mei tachibana -> 角色:橘芽依
+character:xylo forbartz -> 角色:赛罗·弗巴茨
+character:lululee ashford -> 角色:露露莉·艾修弗特
+character:louis arneb -> 角色:鲁伊·阿内芙
+character:jun sakurada -> 角色:樱田纯
+character:hikari kuroda -> 角色:黑田光
+character:nu wa -> 角色:女娲
+character:garo -> 角色:伽罗
+character:sorceress sellen -> 角色:瑟濂
+character:hertrude sera fanoss -> 角色:赫尔特鲁德·赛拉·凡欧斯
+character:chitose amano -> 角色:天野千岁
+character:herja -> 角色:‌赫丽雅
+character:filgia parvain -> 角色:菲尔吉雅·帕尔文
+character:pliszka -> 角色:鹡鸰
+character:manaka sajou -> 角色:沙条爱歌
+character:takao ameku -> 角色:天久鹰央
+character:cliffheart -> 角色:崖心
+character:lava -> 角色:炎熔
+character:parasoul -> 角色:帕娜索
+character:yuuka houkou -> 角色:宝交祐佳
+character:setarau tetora -> 角色:塞塔劳·特特拉
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27778,6 +27861,15 @@ group:polier kitchen -> 团队:ぽりえるキッチン
 group:osiris pictures -> 团队:オシリスピクチャーズ
 group:nemunoya -> 团队:ねむのや
 group:lesson wonder -> 团队:れっすんわんだ
+group:nyuntaro shouten -> 团队:にゅんたろ商店
+group:kirameki sanmyaku -> 团队:きらめき山脈
+group:gongon bokujou -> 团队:ゴンゴン牧場
+group:mousou kai no juunin wa ikiteiru. -> 团队:妄想界の住人は生きている。
+group:the devil you know -> 团队:ザ・デビル・ユー・ノウ
+group:hormone shokudou -> 团队:ホルモン食堂
+group:masago 3-chome -> 团队:真砂3丁目
+group:tonjiru stock kanryou desu wa -> 团队:豚汁ストック完了ですわっ!
+group:aoi-dou -> 团队:アオイ堂
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -43671,6 +43763,23 @@ artist:shinogiri zun -> 艺术家:忍桐ずん
 artist:panda ekisu -> 艺术家:パンダエキス
 artist:bavarois-bass -> 艺术家:ババロアバス
 artist:kanieda -> 艺术家:かにえだ
+artist:nyuntarou -> 艺术家:にゅん太郎
+artist:chomolungma sanmyaku -> 艺术家:チョモランマ山脈
+artist:date ren -> 艺术家:伊達レン
+artist:geki-sum -> 艺术家:ゲキサム
+artist:ushigon -> 艺术家:ウシゴン
+artist:meeru -> 艺术家:めえる
+artist:kandanchi -> 艺术家:漢弾地 | 成瀬川あおば
+artist:iokawa -> 艺术家:五百川
+artist:tera midori -> 艺术家:てらみどり
+artist:zea lark -> 艺术家:ゼア・ラーク
+artist:arima sekai -> 艺术家:アリマセカイ
+artist:masago ryouichi -> 艺术家:真砂亮一
+artist:yuuki yuki -> 艺术家:優希ユキ
+artist:novak -> 艺术家:のばく
+artist:tonezato honu -> 艺术家:豊音里ホヌ
+artist:gennsui -> 艺术家:元帥
+artist:aoi yoru -> 艺术家:アオイヨル
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
@@ -44007,7 +44116,7 @@ male:scar -> 男性:瘢痕
 male:skinsuit -> 男性:人皮衣
 male:tanlines -> 男性:晒痕
 male:anorexic -> 男性:瘦骨嶙峋
-male:bbm -> 男性:胖男人
+male:bbm -> 男性:大码美男
 male:ssbbm -> 男性:超级胖男人
 male:weight gain -> 男性:体重增加
 male:ahegao -> 男性:阿黑颜
@@ -44582,7 +44691,7 @@ female:scar -> 女性:瘢痕
 female:skinsuit -> 女性:人皮衣
 female:tanlines -> 女性:晒痕
 female:anorexic -> 女性:瘦骨嶙峋
-female:bbw -> 女性:胖女人
+female:bbw -> 女性:大码美女
 female:ssbbw -> 女性:超级胖女人
 female:weight gain -> 女性:体重增加
 female:ahegao -> 女性:阿黑颜
