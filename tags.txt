@@ -5179,7 +5179,7 @@ character:lunamaria hawke -> 角色:露娜玛丽亚·霍克
 character:flay allster -> 角色:芙蕾·阿尔斯塔
 character:cagalli yula athha -> 角色:卡嘉莉·尤拉·阿斯哈
 character:lacus clyne -> 角色:拉克丝·克莱茵
-character:haruhiko ichijou -> 角色:一条晴彦
+character:haruhiko ichijo -> 角色:一条晴彦
 character:mai kawakami -> 角色:川神舞
 character:reina izumi -> 角色:和泉玲奈
 character:koito minase -> 角色:水无濑小糸
@@ -5595,8 +5595,8 @@ character:sabito -> 角色:锖兔
 character:tengen uzui -> 角色:宇髄天元
 character:hodaka morishima -> 角色:森岛帆高
 character:chiaki minami -> 角色:南千秋
-character:haruka minami -> 角色:南夏奈
-character:kana minami -> 角色:南春香
+character:haruka minami -> 角色:南春香
+character:kana minami -> 角色:南夏奈
 character:mako -> 角色:真
 character:yuka uchida -> 角色:内田由加
 character:kaede azusagawa -> 角色:梓川枫
@@ -6576,7 +6576,6 @@ character:captain nemo -> 角色:尼莫船长
 character:sukuna -> 角色:两面宿傩
 character:yuuji itadori -> 角色:虎杖悠仁
 character:megumi fushiguro -> 角色:伏黑惠
-character:caitlyn -> 角色:凯特琳（皮城女警）
 character:nikaido -> 角色:二阶堂
 character:reno -> 角色:里诺
 character:aegir -> 角色:埃吉尔
@@ -7692,7 +7691,7 @@ character:monica kruszewski -> 角色:莫妮卡·库鲁席夫斯基
 character:jessie rasberry -> 角色:杰西
 character:tamaki -> 角色:环
 character:nagisa -> 角色:凪咲
-character:nanami -> 角色:七海
+character:nanami -> 角色:七海 | 奈奈美
 character:misaki -> 角色:海咲
 character:sayuri -> 角色:小百合
 character:helena -> 角色:海伦娜
@@ -9114,7 +9113,6 @@ character:epsilon -> 角色:艾普西隆
 character:cid kagenou -> 角色:希德·卡盖诺（暗影）
 character:eta -> 角色:伊塔
 character:mona kawai -> 角色:川井百奈
-character:lux -> 角色:拉克丝
 character:naga the serpent -> 角色:白蛇娜卡
 character:tsukasa akeuraji -> 角色:明浦路司
 character:jun yodaka -> 角色:夜鹰纯
@@ -10310,7 +10308,7 @@ character:quinn -> 角色:奎因（德玛西亚之翼）
 character:karma -> 角色:卡尔玛（天启者）
 character:veigar -> 角色:维迦（邪恶小法师）
 character:shyvana -> 角色:希瓦娜（龙血武姬）
-character:garen -> 角色:盖伦（德玛西亚之力）
+character:garen crownguard -> 角色:盖伦（德玛西亚之力）
 character:fiora laurent -> 角色:菲奥娜（无双剑姬）
 character:ryze -> 角色:瑞兹（符文法师）
 character:tristana -> 角色:崔丝塔娜（麦林炮手）
@@ -10585,7 +10583,7 @@ character:mia adenauer -> 角色:米亚·阿登纳瓦
 character:kureha enomoto -> 角色:榎本红叶
 character:amina -> 角色:阿米娜
 character:suzune inukami -> 角色:犬上铃音
-character:rose -> 角色:萝兹
+character:rose -> 角色:萝兹 | 萝洁
 character:lishu -> 角色:里树
 character:bois belleau -> 角色:贝劳森林
 character:allucia citrus -> 角色:艾露西亚·西特拉斯
@@ -11105,7 +11103,6 @@ character:alisa bosconovitch -> 角色:亚莉莎·伯斯科诺维奇
 character:miary zo -> 角色:米娅莉·佐
 character:jodie karen bakuryuu -> 角色:裘蒂‧爆龙‧卡莲
 character:ume mizunoe -> 角色:水之江梅
-character:komaro michinoko -> 角色:陆奥小麻吕
 character:yuta okkotsu -> 角色:乙骨忧太
 character:euphausia etoreika -> 角色:尤法西娅·艾托蕾卡
 character:meiya mitsurugi -> 角色:御剑冥夜
@@ -12792,7 +12789,7 @@ character:izumi tokutomi -> 角色:德富泉
 character:seika -> 角色:圣华
 character:wada -> 角色:和田
 character:yamamoto -> 角色:山本
-character:sakura uta -> 角色:佐仓诗
+character:uta sakura from haibara-kun -> 角色:佐仓诗
 character:vereesa windrunner -> 角色:温蕾萨·风行者
 character:poem kohinata -> 角色:小日向微笑
 character:neo nakano -> 角色:中埜音绪
@@ -12842,7 +12839,7 @@ character:nemo anemo -> 角色:姊母娞摩
 character:hiyori kashiwada -> 角色:柏田日和
 character:dolly dalmatian -> 角色:多莉·达尔马提亚
 character:dylan dalmatian -> 角色:迪伦·达尔马提亚
-character:scarlet castiel -> 角色:斯卡蕾特·卡斯蒂尔
+character:scarlett castiel -> 角色:斯卡蕾特·卡斯蒂尔
 character:koharu fuyutsuki -> 角色:冬月小春
 character:yakuko etsushimaru -> 角色:越司丸益子
 character:toshiko tatsuno -> 角色:辰野俊子
@@ -12990,7 +12987,7 @@ character:maki maehara -> 角色:前原真树
 character:tristina purplehorse -> 角色:特里丝蒂娜·紫马
 character:achichi mela -> 角色:热千玫拉
 character:senna abaru -> 角色:赛娜（涤魂圣枪）
-character:caitlyn kiramman -> 角色:‌凯特琳（皮城女警）
+character:caitlyn kiramman -> 角色:凯特琳（皮城女警）
 character:revenge -> 角色:复仇
 character:benjamin grimm -> 角色:本杰明·格瑞姆
 character:hikaru kagemori -> 角色:影森光
@@ -13466,6 +13463,28 @@ character:lava -> 角色:炎熔
 character:parasoul -> 角色:帕娜索
 character:yuuka houkou -> 角色:宝交祐佳
 character:setarau tetora -> 角色:塞塔劳·特特拉
+character:clarice fia atlee -> 角色:克拉莉丝·菲亚·亚托利
+character:marie fou lafan -> 角色:‌玛丽艾·冯·拉梵
+character:krai andrey -> 角色:克莱‧安东黎西
+character:rhuda runebeck -> 角色:露妲·伦贝克
+character:yuki yukishita -> 角色:雪下祐树
+character:rintaro tsumugi -> 角色:䌷凜太郎
+character:liverpool -> 角色:利物浦
+character:chloe honma -> 角色:本间黑江
+character:anais -> 角色:艾妮丝
+character:hatsumi hanamura -> 角色:花邑初实
+character:ruija -> 角色:路易贾
+character:matama akoya -> 角色:阿古屋真珠
+character:lisette -> 角色:莉泽特
+character:lailah -> 角色:莱拉
+character:symonne -> 角色:希蒙
+character:edna -> 角色:艾德娜
+character:alisha diphda -> 角色:艾丽夏
+character:sorey -> 角色:史雷
+character:mikleo -> 角色:米库里欧
+character:rita mordio -> 角色:莉塔·莫尔帝欧
+character:zaveid -> 角色:札维塔
+character:cecilia lorei -> 角色:塞西莉亚·罗蕾
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -14942,7 +14961,7 @@ group:junshain inoue -> 团队:准社员井上
 group:mad order -> 团队:MAD ORDER
 group:ochikonium -> 团队:おちこにうむ
 group:arusenchioratatema -> 团队:アルセンチオラタテマ
-group:fonchau -> 团队:蜂巢
+group:beeeee nest -> 团队:蜂巢
 group:abalone soft -> 团队:Abalone Soft
 group:randou house -> 团队:乱道ハウス
 group:chocolate chuudoku -> 团队:チョコレイト中毒
@@ -26036,7 +26055,6 @@ group:dorayakiya -> 团队:どらやきや
 group:kazumiya -> 团队:かずみ屋
 group:high land -> 团队:HIGH:LAND
 group:shibasaki shouji -> 团队:柴崎障子
-group:ecchi ecchi daifuku -> 团队:えちえち大福
 group:hoyhoy colo -> 团队:ホイホイこーろ
 group:higashinodou -> 团队:東ノ堂
 group:imagescript -> 团队:イメージscript
@@ -26221,7 +26239,7 @@ group:morelia standard -> 团队:もれりあすたんだーど
 group:orutama -> 团队:オルタマ
 group:gelatin koubou -> 团队:ゼラチン工房
 group:marukuramaru -> 团队:まる鞍丸
-group:shigaeya -> 团队:しがえ屋
+group:osunuya -> 团队:おすぬ屋
 group:nemaki wa sailor fuku -> 团队:寝間着はセーラー服
 group:mochigometei -> 团队:もちごめ亭
 group:ikkyuu nyuukon -> 团队:一球入魂
@@ -26504,7 +26522,6 @@ group:takotsubo-tei sekihaku -> 团队:たこつぼ亭迹帛
 group:syakunage -> 团队:しゃくなげ
 group:jast usa -> 团队:JAST USA
 group:yoga dojo -> 团队:ヨガ道場
-group:parasute -> 团队:みずのウロ（ぷらすて）
 group:misanga -> 团队:ミサンガ
 group:panda ekisu -> 团队:パンダエキス
 group:weiss children -> 团队:ヴァイスチルドレン
@@ -27437,7 +27454,6 @@ group:torotoro yume banana -> 团队:とろとろ夢ばなな
 group:rocinante -> 团队:ロシナンテ
 group:nana no moe -> 团队:Nana no moe
 group:upstick -> 团队:upStick
-group:kakun -> 团队:カークン
 group:myajima -> 团队:みゃ島
 group:tokyo gunjo -> 团队:东京群青
 group:ichigo no monogatari -> 团队:草莓的故事
@@ -27534,7 +27550,7 @@ group:radical tenshi -> 团队:ラジカル天使
 group:bottebote -> 团队:ボッテボテ
 group:ringokai -> 团队:林檎会
 group:asia no hiraki -> 团队:あじあのひらき
-group:mizu no uro -> 团队:みずのウロ
+group:mizu no uro -> 团队:みずのウロ（ぷらすて）
 group:maguro fiction -> 团队:マグロ☆フィクション
 group:tsubakitei -> 团队:椿亭
 group:morningstar rush -> 团队:モニスタラッシュ
@@ -27870,6 +27886,9 @@ group:hormone shokudou -> 团队:ホルモン食堂
 group:masago 3-chome -> 团队:真砂3丁目
 group:tonjiru stock kanryou desu wa -> 团队:豚汁ストック完了ですわっ!
 group:aoi-dou -> 团队:アオイ堂
+group:atuworks -> 团队:あてゅわぁくす
+group:room101 -> 团队:101号室
+group:puccacino -> 团队:ぷかちーの
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -28012,7 +28031,6 @@ artist:sasai saji -> 艺术家:笹井さじ
 artist:okazaki takeshi -> 艺术家:岡崎武士
 artist:harukaze soyogu -> 艺术家:春风ソヨグ
 artist:kasi -> 艺术家:华师
-artist:cheru -> 艺术家:ちぇる
 artist:umedama nabu -> 艺术家:梅玉奈部
 artist:aranmaru -> 艺术家:亚兰丸
 artist:tachibana omina -> 艺术家:立花オミナ
@@ -29694,7 +29712,7 @@ artist:nishikawa kouto -> 艺术家:西川孔人
 artist:torosawa -> 艺术家:とろさわ
 artist:sekira ame -> 艺术家:せきらあめ
 artist:koayako -> 艺术家:コアヤアコ
-artist:yagami shuuichi -> 艺术家:八神秋一
+artist:yagami shuichi -> 艺术家:八神秋一
 artist:aimaitei umami -> 艺术家:愛昧亭うまみ
 artist:ohara hiroki -> 艺术家:绪原博绮
 artist:hanaduka ryouji -> 艺术家:华塚良治
@@ -33194,7 +33212,7 @@ artist:goma -> 艺术家:ごま
 artist:goma satoshi -> 艺术家:ごまさとし
 artist:gomabura -> 艺术家:ごまぶら
 artist:gomashi -> 艺术家:ごまし
-artist:gomatamago -> 艺术家:ゴマタマゴ
+artist:akane midori -> 艺术家:朱音ミドリ
 artist:gomoku tsukune -> 艺术家:ごもくつくね
 artist:gomtang -> 艺术家:GomTang
 artist:gomu -> 艺术家:ゴム
@@ -35156,7 +35174,7 @@ artist:kurosaki yuuri -> 艺术家:黒崎 百利
 artist:kurosawa -> 艺术家:クロサワ
 artist:kurosawa shouhei -> 艺术家:黒沢庄平
 artist:kuroshiki -> 艺术家:玄式
-artist:kurosirogurei -> 艺术家:黒白ぐれい
+artist:ushi daifuku -> 艺术家:牛大福
 artist:kurosu -> 艺术家:黒須
 artist:kurosuke -> 艺术家:黒すけ
 artist:kurota -> 艺术家:くろた
@@ -42837,7 +42855,6 @@ artist:shiro maru -> 艺术家:白丸
 artist:karigura -> 艺术家:カリぐら
 artist:hotate innovation studio -> 艺术家:ほたてイノベーションスタジオ
 artist:fusatsugu -> 艺术家:ふさつぐ
-artist:siroi sio -> 艺术家:白麹シヲ
 artist:kouheki -> 艺术家:紅碧
 artist:res -> 艺术家:res
 artist:junn -> 艺术家:JUNN
@@ -43231,7 +43248,6 @@ artist:yuri nayuta -> 艺术家:悠理なゆた
 artist:gurasion -> 艺术家:ぐらしおん
 artist:osushi 961 -> 艺术家:おすし961
 artist:tomochi -> 艺术家:ともち
-artist:koyama sunao -> 艺术家:こやま沙緒
 artist:inukai mofu -> 艺术家:犬養モフ
 artist:sarako -> 艺术家:こじまたけし
 artist:aa hoshikawa -> 艺术家:あゝほしかわ
@@ -43431,8 +43447,7 @@ artist:kurosaki -> 艺术家:クロサキ
 artist:samo -> 艺术家:サモ
 artist:hashiba kanpachi -> 艺术家:羽柴かんぱち
 artist:lftn -> 艺术家:LFTN
-artist:tsukasa yuuki -> 艺术家:司由纪(司ゆうき)
-artist:sonora -> 艺术家:ソノラ
+artist:tsukasa yuuki -> 艺术家:司由纪
 artist:ichihi -> 艺术家:イチヒ
 artist:minchi -> 艺术家:みんち
 artist:tel-o -> 艺术家:TEL-O
@@ -43706,7 +43721,6 @@ artist:topu -> 艺术家:トプ
 artist:kotamatimo -> 艺术家:こたまちも
 artist:akifn -> 艺术家:AkiFn
 artist:shikoutsubo -> 艺术家:シコウツボ
-artist:furry -> 艺术家:オルトロスは恋がしたい
 artist:un equals shokutarou -> 艺术家:うん＝食太郎
 artist:ninoji -> 艺术家:にのじ
 artist:rinon9 -> 艺术家:riNon9
@@ -43780,6 +43794,16 @@ artist:novak -> 艺术家:のばく
 artist:tonezato honu -> 艺术家:豊音里ホヌ
 artist:gennsui -> 艺术家:元帥
 artist:aoi yoru -> 艺术家:アオイヨル
+artist:egawa tatsuya -> 艺术家:江川达也
+artist:yakuya -> 艺术家:やくや
+artist:maruko tooto -> 艺术家:丸子とーと
+artist:leveen -> 艺术家:Leveen
+artist:omuankou -> 艺术家:おむあんこ
+artist:heisei -> 艺术家:へいせい
+artist:namiki nazu -> 艺术家:並木なず
+artist:moeno yukiji -> 艺术家:萠乃雪路
+artist:pucachi -> 艺术家:ぷかち
+artist:koreeda kazuhiro -> 艺术家:是枝和宏
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
