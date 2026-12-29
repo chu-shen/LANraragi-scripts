@@ -3139,6 +3139,11 @@ parody:ameku takao no suiri karte -> 原作:天久鹰央的推理病历表
 parody:shuukan watashi no onii-chan -> 原作:周刊 我最爱的哥哥
 parody:figure 17 -> 原作:宇宙人形 17
 parody:licca vignette -> 原作:丽佳娃娃
+parody:isaku -> 原作:遗作
+parody:deatte 5-byou de battle -> 原作:见面之后5秒开始战斗
+parody:zatsutabi -> 原作:随兴旅
+parody:you shou yan -> 原作:有兽焉
+parody:gunparade march -> 原作:高机动幻想
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -13485,6 +13490,27 @@ character:mikleo -> 角色:米库里欧
 character:rita mordio -> 角色:莉塔·莫尔帝欧
 character:zaveid -> 角色:札维塔
 character:cecilia lorei -> 角色:塞西莉亚·罗蕾
+character:kikuri -> 角色:菊理
+character:mahoro hamasaki -> 角色:滨崎茉幌
+character:gratia -> 角色:库拉蒂
+character:linko -> 角色:灵可
+character:tomochika dannoura -> 角色:坛之浦知千佳
+character:amphelise windmere -> 角色:安费莉丝·温德米尔
+character:nekyndalia -> 角色:涅肯达莉亚
+character:pasadena -> 角色:帕萨迪纳
+character:u-522 -> 角色:U-522
+character:suruga -> 角色:鲪（駿河）
+character:yuri amagake -> 角色:天翔优利
+character:aya taketomi -> 角色:竹富亚矢
+character:yuuki nozaki -> 角色:野崎夕姬
+character:yuzu takanashi -> 角色:小鸟游柚
+character:ayaka nakano -> 角色:中野綾香
+character:kotoha hiiragi -> 角色:柊琴叶
+character:runa kusakari -> 角色:草刈露娜
+character:shion kusakabe -> 角色:日下部诗稳
+character:chika suzugamori -> 角色:铃森千夏
+character:seika mori -> 角色:森精华
+character:sayuri nishi -> 角色:尼子纱由里
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27889,6 +27915,8 @@ group:aoi-dou -> 团队:アオイ堂
 group:atuworks -> 团队:あてゅわぁくす
 group:room101 -> 团队:101号室
 group:puccacino -> 团队:ぷかちーの
+group:hakeverse -> 团队:ハケverse
+group:noanoa sanjuushi -> 团队:のあのあ三銃士
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -28680,7 +28708,7 @@ artist:takashita takashi -> 艺术家:たかしたたかし
 artist:yokoi rego -> 艺术家:横井レゴ
 artist:amayumi -> 艺术家:あまゆみ
 artist:ameya kirica -> 艺术家:飴屋きりか
-artist:arsenal -> 艺术家:アーセナル
+artist:arsenal -> 艺术家:アーセナル|左倉かなを
 artist:asagi ryu -> 艺术家:あさぎ龍
 artist:hayano rinta -> 艺术家:早野りんた
 artist:jenigata -> 艺术家:ジェニガタ
@@ -33314,7 +33342,7 @@ artist:haison -> 艺术家:ハイソン
 artist:haito mitori -> 艺术家:灰都みとり
 artist:haitukun -> 艺术家:Haitukun
 artist:haizaki mejiro -> 艺术家:灰崎めじろ
-artist:haji -> 艺术家:ﾊｼﾞ
+artist:haji -> 艺术家:恥
 artist:hajime -> 艺术家:創
 artist:hajime-san. -> 艺术家:はじめさん。
 artist:hajin -> 艺术家:Hajin
@@ -42133,7 +42161,7 @@ artist:marumai -> 艺术家:まるまい
 artist:kyozow -> 艺术家:きょぞう
 artist:london inu -> 艺术家:London犬
 artist:manchi kan -> 艺术家:マンチ★カン
-artist:matanoshita saguru -> 艺术家:またのした
+artist:matanoshita saguru -> 艺术家:またのしたさぐる
 artist:mato mai -> 艺术家:まと舞
 artist:matsuda yuusuke -> 艺术家:マツダユウスケ
 artist:moroheiya -> 艺术家:もろへいや
@@ -42528,7 +42556,7 @@ artist:black7 -> 艺术家:BLACK7
 artist:cloudy -> 艺术家:CLOUDY
 artist:ak -> 艺术家:AK
 artist:no name -> 艺术家:no name
-artist:sankaku noel -> 艺术家:三角ノエ
+artist:sankaku noel -> 艺术家:三角ノエル
 artist:kaisen donburi -> 艺术家:かいせんどんぶり
 artist:itano chiharu -> 艺术家:「冬将軍」
 artist:tetetor-oort -> 艺术家:田代憂
@@ -43804,6 +43832,12 @@ artist:namiki nazu -> 艺术家:並木なず
 artist:moeno yukiji -> 艺术家:萠乃雪路
 artist:pucachi -> 艺术家:ぷかち
 artist:koreeda kazuhiro -> 艺术家:是枝和宏
+artist:aozora nan -> 艺术家:青空なん
+artist:ita p -> 艺术家:いたぴー
+artist:karatabe -> 艺术家:からたべ
+artist:kitamatsuya -> 艺术家:北松屋
+artist:ariamaru bonnou -> 艺术家:ありあまる煩悩
+artist:asanagi sion -> 艺术家:アサナギシオン
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
