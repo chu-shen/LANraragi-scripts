@@ -3144,6 +3144,8 @@ parody:deatte 5-byou de battle -> 原作:见面之后5秒开始战斗
 parody:zatsutabi -> 原作:随兴旅
 parody:you shou yan -> 原作:有兽焉
 parody:gunparade march -> 原作:高机动幻想
+parody:majin tantei nougami neuro -> 原作:魔人侦探食脑奈罗
+parody:mahjong fight girl -> 原作:麻将格斗少女
 character:alice -> 角色:爱丽丝
 character:akane hino -> 角色:日野茜
 character:ibuki -> 角色:伊吹
@@ -13511,6 +13513,19 @@ character:shion kusakabe -> 角色:日下部诗稳
 character:chika suzugamori -> 角色:铃森千夏
 character:seika mori -> 角色:森精华
 character:sayuri nishi -> 角色:尼子纱由里
+character:lust -> 角色:拉丝特
+character:hanyang type 88 -> 角色:汉阳造88式 | 江小爱
+character:belveth -> 角色:卑尔维斯（虚空女皇）
+character:simonov -> 角色:西蒙诺夫
+character:shipka -> 角色:希普卡
+character:serdyukov -> 角色:谢尔久科夫
+character:jefuty -> 角色:洁芙缇
+character:ripper -> 角色:切割者
+character:kanemaru gatebridge torako -> 角色:金丸门虎耳子
+character:sanae funamori -> 角色:船守早苗
+character:yurine hanzawa -> 角色:半泽由里子
+character:moeko sekine -> 角色:关根萌子
+character:nilah -> 角色:尼菈（不羁之悦）
 group:1 -> 团队:1
 group:13 -> 团队:13
 group:27 -> 团队:27
@@ -27917,6 +27932,12 @@ group:room101 -> 团队:101号室
 group:puccacino -> 团队:ぷかちーの
 group:hakeverse -> 团队:ハケverse
 group:noanoa sanjuushi -> 团队:のあのあ三銃士
+group:dangerous rabbit -> 团队:デンジャラス・ラビット
+group:neko daishuurai -> 团队:猫大襲来 | 門門門門
+group:studio daikokuten -> 团队:STUDIO大黒天
+group:nureshidare -> 团队:濡れ枝垂れ
+group:usasetsu -> 团队:右左折
+group:aoki tsubasa -> 团队:蒼き翼
 artist:2 -> 艺术家:2
 artist:7 -> 艺术家:7
 artist:8 -> 艺术家:8
@@ -30001,7 +30022,7 @@ artist:kishiri toworu -> 艺术家:ヲルト
 artist:yakitomato -> 艺术家:八木户マト
 artist:ban kazuyasu -> 艺术家:伴カズヤス
 artist:kaneko toshiaki -> 艺术家:かねことしあき
-artist:labui -> 艺术家:羅ぶい
+artist:labui -> 艺术家:羅ぶい|朝賀えり
 artist:tanaka ginji -> 艺术家:田中银二
 artist:tetsuyama kaya -> 艺术家:鉄山かや
 artist:oota takeshi -> 艺术家:大田武志
@@ -43838,6 +43859,15 @@ artist:karatabe -> 艺术家:からたべ
 artist:kitamatsuya -> 艺术家:北松屋
 artist:ariamaru bonnou -> 艺术家:ありあまる煩悩
 artist:asanagi sion -> 艺术家:アサナギシオン
+artist:hitosaka -> 艺术家:ヒトサカ
+artist:mangetsu wasabi -> 艺术家:満月わさび
+artist:nana chikebo -> 艺术家:七チケボ
+artist:mon -> 艺术家:も～ん
+artist:daikokuten -> 艺术家:大黒天
+artist:oshinoso -> 艺术家:おしのそ
+artist:tsugino -> 艺术家:つぎの
+artist:ekor -> 艺术家:EKOR
+artist:shougun -> 艺术家:将軍
 cosplayer:otohara an -> Coser:乙原あん
 cosplayer:rioko -> Coser:rioko凉凉子
 cosplayer:atsuki -> Coser:あつき
